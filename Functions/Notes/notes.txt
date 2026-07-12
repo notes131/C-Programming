@@ -1,0 +1,23 @@
+Functions:
+A block of code enclosed in a container is simply knows as a function
+
+Need for function:
+once a function is implemented, we can use that any number of times -> Reusability
+To improve readability
+
+syntax:
+return_type function_name(datatype parameter1, .....) {
+    // code & return 
+}
+
+if the function is returning any value, then we have mention the datatype of returned value as return_value
+if the function is not returning any value, then return_type should be mentioned as void
+
+
+int main() {
+    return 0;
+}
+
+
+
+
