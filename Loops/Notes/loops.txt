@@ -1,0 +1,29 @@
+For Loop:
+this loop executes only when the condition is true
+executes minimum 0 times.
+
+syntax:
+for(initialisation; condition; increment/decrement) {
+    // code
+}
+
+While Loop:
+while loop executes only when the condition is true 
+executes minimum 0 times.
+
+syntax:
+initialisation
+while(condition) {
+    // code
+    increment / decrement / value change
+} 
+
+Do While Loop:
+Executes atleast 1 time
+
+syntax:
+Initialisation
+do {
+    // code
+    // variable updation
+} while(condition)
